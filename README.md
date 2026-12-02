@@ -9,7 +9,7 @@
 | `webserver-ivanko` | `nginx:1.15.12-alpine` | вебсервер, HTTP → HTTPS, SSL |
 
 Сайт доступний за локальним доменом `https://yuliana-ivanko.local` (запис у файлі `hosts`).
-Проєкт розгорнуто на двох машинах: Windows 11 (Docker Desktop) та Ubuntu 24.04 (Docker Engine у VirtualBox), з'єднаних мережею host-only.
+Проєкт розгорнуто на двох віртуальних машинах: Windows 11 (Docker Desktop, QEMU/KVM) та Ubuntu 24.04 (Docker Engine, VirtualBox), з'єднаних спільною мережею 192.168.100.0/24.
 
 ## Запуск
 
@@ -25,4 +25,4 @@
 
 Файли `.env`, `*.key` і `*.crt` не потрапляють у репозиторій (`.gitignore`).
 
-Автор: Юліана Іванко, група ПП-24, НУ «Львівська політехніка», 2025.
+Автор: Юліана Іванко, група ПП-24, НУ «Львівська політехніка», 2026.
